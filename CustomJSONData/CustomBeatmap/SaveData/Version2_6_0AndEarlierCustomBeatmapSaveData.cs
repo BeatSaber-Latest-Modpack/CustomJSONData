@@ -273,7 +273,7 @@ namespace CustomJSONData.CustomBeatmap
                 {
                     switch (objectName)
                     {
-                        case "_time":
+                        case "_headTime":
                             time = (float?)reader.ReadAsDouble() ?? time;
                             break;
 
@@ -285,7 +285,7 @@ namespace CustomJSONData.CustomBeatmap
                             headLineIndex = reader.ReadAsInt32Safe() ?? headLineIndex;
                             break;
 
-                        case "_noteLineLayer":
+                        case "_headLineLayer":
                             noteLineLayer = (_NoteLineLayer?)reader.ReadAsInt32Safe() ?? noteLineLayer;
                             break;
 
@@ -294,7 +294,7 @@ namespace CustomJSONData.CustomBeatmap
                                 (float?)reader.ReadAsDouble() ?? headControlPointLengthMultiplier;
                             break;
 
-                        case "_noteCutDirection":
+                        case "_headCutDirection":
                             noteCutDirection = (_NoteCutDirection?)reader.ReadAsInt32Safe() ?? noteCutDirection;
                             break;
 
